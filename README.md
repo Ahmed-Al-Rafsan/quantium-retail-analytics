@@ -89,7 +89,9 @@ This project was completed as part of the [Quantium Data Analytics Job Simulatio
 ## 👤 Author
 
 **Ahmed Al Rafsan** — Data Analyst | MBIS (Data Analytics), AIH Melbourne
-[LinkedIn](https://www.linkedin.com/in/ahmed-al-rafsan/) · [GitHub](https://github.com/)
+
+🔗 [LinkedIn](https://www.linkedin.com/in/ahmed-al-rafsan-/) · 💻 [GitHub](https://github.com/Ahmed-Al-Rafsan) · ▶️ [YouTube — Rafsan Data & AI Lab](https://www.youtube.com/@AhmedAlRafsan)
+
 
 ---
 
